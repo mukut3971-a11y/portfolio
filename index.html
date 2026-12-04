@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mukut – Info Insight | Turning Information Into Insight</title>
+<meta name="description" content="Mukut of Info Insight turns ideas, information and complex challenges into meaningful insights and impactful digital experiences.">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#101010;--bg2:#191919;--ac:#FF5A1F;--ac2:#FF7A3D;--tx:#F5F5F5;--mu:#A5A5A5;--ln:rgba(255,255,255,.1);--r:24px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:90px;color-scheme:dark;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Manrope,"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ac2);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding:110px 0}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.03em;font-weight:800}
+h2{font-size:clamp(34px,5vw,60px)}
+p{margin:0}
+.mu{color:var(--mu)}
+.lab{color:var(--ac);font-weight:700;font-size:15px;margin-bottom:18px;display:block}
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:999px;padding:8px 8px 8px 24px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .25s,background .25s,border-color .25s}
+.btn i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--ac);color:#fff;transition:transform .3s}
+.btn:hover i{transform:translateX(3px) rotate(-45deg)}
+.btn.w{background:#fff;color:#111}
+.btn.o{background:var(--ac);color:#fff}.btn.o i{background:#fff;color:var(--ac)}
+.btn.g{padding:14px 26px;border-color:var(--ln);background:rgba(0,0,0,.25);backdrop-filter:blur(8px)}
+.btn.g:hover{border-color:var(--tx)}
+.btn.pl{padding:14px 26px}
+.btn:hover{transform:translateY(-2px)}
+svg{display:block}
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,backdrop-filter .3s}
+header.s{background:rgba(16,16,16,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}.logo span{color:var(--mu);font-weight:500}
+.links{display:flex;align-items:center;gap:34px}
+.links a.l{font-size:15px;color:#e8e8e8;position:relative;padding:6px 0}
+.links a.l::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.links a.l:hover::after,.links a.l.on::after{transform:scaleX(1)}
+.burger{display:none;background:none;border:1px solid var(--ln);color:var(--tx);width:44px;height:44px;border-radius:50%;cursor:pointer}
+/* hero */
+.hero{padding:0;margin:12px 12px 0;border-radius:0 0 56px 56px;position:relative;overflow:hidden;min-height:min(900px,100svh);display:flex;align-items:flex-end;background:radial-gradient(120% 90% at 70% 20%,#FF5A1F 0%,#c8321a 45%,#3b0f0f 100%)}
+.hero .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.b1{width:420px;height:420px;background:#ff8a4d;top:-100px;right:10%}
+.b2{width:360px;height:360px;background:#ff2e1f;bottom:-120px;left:30%;animation-delay:-6s}
+@keyframes drift{to{transform:translate(-60px,50px) scale(1.15)}}
+.hero .in{position:relative;z-index:2;width:min(1200px,100% - 40px);margin:0 auto;padding:150px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(46px,8vw,116px);letter-spacing:-.045em;line-height:.95}
+.hero .hi{font-weight:700;font-size:20px;margin-bottom:22px;display:block}
+.hero .intro{max-width:480px;margin:28px 0 34px;font-size:18px;color:rgba(255,255,255,.88)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.vis{align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:360px}
+.vis svg{width:min(460px,100%);height:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.35))}
+.scroll{position:absolute;z-index:2;left:50%;bottom:18px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.6);border-radius:14px}
+.scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+/* load-in: one orchestrated moment */
+.e{opacity:0;transform:translateY(28px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+/* highlights */
+.hl{padding:0;margin:0 12px;background:var(--bg2);border-radius:0 0 40px 40px}
+.hl ul{list-style:none;margin:0;padding:34px 0;display:grid;grid-template-columns:repeat(4,1fr)}
+.hl li{padding:6px 28px;border-left:1px solid var(--ln)}
+.hl li:first-child{border:0;padding-left:0}
+.hl small{color:var(--ac);font-weight:800;font-size:14px;display:block}
+.hl b{font-size:18px;font-weight:700}
+/* about */
+.about .g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.about .r p{font-size:clamp(20px,2.2vw,26px);font-weight:600;line-height:1.4;letter-spacing:-.01em}
+.about .r p+p{font-size:17px;font-weight:400;color:var(--mu);margin:20px 0 32px;letter-spacing:0}
+/* skills */
+.sk h2{max-width:720px;margin-bottom:56px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--bg2);border:1px solid var(--ln);border-radius:var(--r);padding:32px;transition:transform .35s,border-color .35s,background .35s}
+.card:hover{transform:translateY(-6px);border-color:rgba(255,90,31,.6);background:#1f1a18}
+.ic{width:52px;height:52px;border-radius:16px;background:rgba(255,90,31,.14);color:var(--ac2);display:grid;place-items:center;margin-bottom:26px}
+.card h3{font-size:22px;letter-spacing:-.02em;margin-bottom:10px}
+.card p{color:var(--mu);font-size:15px}
+/* projects */
+.pr .top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.pc{display:block}
+.pimg{aspect-ratio:3/4;border-radius:28px;overflow:hidden;position:relative}
+.pimg svg{width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .pimg svg,.pc:focus-visible .pimg svg{transform:scale(1.07)}
+.pc .cat{color:var(--ac);font-weight:700;font-size:14px;margin:22px 0 6px}
+.pc h3{font-size:26px;letter-spacing:-.02em}
+.pc p{color:var(--mu);margin:8px 0 14px;font-size:15px}
+.pc .v{font-weight:700;display:inline-flex;gap:8px;align-items:center;border-bottom:1px solid var(--ac);padding-bottom:2px}
+.pc:hover .v svg{transform:translateX(4px)}.v svg{transition:transform .3s}
+/* approach */
+.ap{background:var(--bg2);border-radius:48px;margin:0 12px}
+.ap h2{max-width:640px;margin-bottom:64px}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;counter-reset:s}
+.tl::before{content:"";position:absolute;top:27px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--ac),rgba(255,90,31,.1))}
+.st{padding-right:40px;position:relative}
+.st .n{width:56px;height:56px;border-radius:50%;background:var(--ac);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:28px;box-shadow:0 0 0 8px var(--bg2);position:relative}
+.st h3{font-size:28px;margin-bottom:10px}.st p{color:var(--mu);max-width:320px}
+/* contact */
+.ct .box{border-radius:40px;padding:clamp(28px,6vw,72px);background:radial-gradient(100% 120% at 100% 0%,rgba(255,90,31,.35),transparent 60%),var(--bg2);border:1px solid var(--ln);display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ct h2{margin-bottom:20px}
+.ct ul{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
+.ct li a{display:inline-flex;gap:12px;align-items:center;color:#ddd}.ct li a:hover{color:var(--ac2)}
+form{display:grid;gap:16px}
+label{font-size:14px;font-weight:600;display:grid;gap:8px}
+input,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:16px;padding:15px 18px;width:100%;transition:border-color .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--ac)}
+textarea{min-height:140px;resize:vertical}
+.msg{font-size:14px;min-height:22px;border-radius:12px}
+.msg.err{color:#ff9d7a}.msg.ok{color:#8be0a4}
+/* footer */
+footer{padding:60px 0 40px;margin-top:40px;border-top:1px solid var(--ln)}
+.ft{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.ft nav,.ft .so{display:flex;gap:22px;flex-wrap:wrap;height:auto}
+.ft a:hover{color:var(--ac2)}
+.cp{margin-top:44px;font-size:14px;color:var(--mu)}
+/* reveal on scroll (kept to key blocks) */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:980px){
+ .links{position:fixed;inset:78px 12px auto 12px;flex-direction:column;align-items:stretch;gap:0;background:rgba(25,25,25,.97);border:1px solid var(--ln);border-radius:24px;padding:14px 22px 22px;display:none;margin-top:env(safe-area-inset-top,0px)}
+ .links.open{display:flex}.links a.l{padding:14px 0;border-bottom:1px solid var(--ln)}.links .btn{margin-top:18px;justify-content:space-between}
+ .burger{display:grid;place-items:center}
+ .hero .in{grid-template-columns:1fr;padding-top:120px}.vis{order:-1;min-height:240px}.vis svg{width:260px}
+ .hl ul{grid-template-columns:1fr 1fr;gap:22px 0}.hl li:nth-child(3){border:0;padding-left:0}
+ .about .g,.ct .box{grid-template-columns:1fr;gap:34px}
+ .grid3{grid-template-columns:1fr 1fr}
+ section{padding:80px 0}
+}
+@media(max-width:640px){
+ .grid3{grid-template-columns:1fr}
+ .tl{grid-template-columns:1fr;gap:40px}.tl::before{top:0;bottom:0;left:27px;right:auto;width:2px;height:auto}
+ .st{padding:0 0 0 80px}.st .n{position:absolute;left:0;top:0;margin:0}
+ .hero{border-radius:0 0 36px 36px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.e,.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap"><nav aria-label="Main">
+ <a class="logo" href="#home" aria-label="Mukut, Info Insight – home">Mukut <span>/ Info Insight</span></a>
+ <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="lk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+ <div class="links" id="lk">
+  <a class="l on" href="#home">Home</a><a class="l" href="#about">About</a><a class="l" href="#skills">Skills</a><a class="l" href="#projects">Projects</a><a class="l" href="#contact">Contact</a>
+  <a class="btn w" href="#contact">Let’s Connect <i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+ </div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home" aria-labelledby="h1" style="padding:0">
+ <div class="blob b1"></div><div class="blob b2"></div>
+ <div class="in">
+  <div>
+   <span class="hi e" style="animation-delay:.1s">Hello, I’m Mukut</span>
+   <h1 id="h1" class="e" style="animation-delay:.25s">Turning Information Into Insight.</h1>
+   <p class="intro e" style="animation-delay:.45s">Hi, I’m Mukut. I believe great work begins with curiosity, clear thinking, and the ability to turn complex information into meaningful outcomes.</p>
+   <div class="cta e" style="animation-delay:.6s">
+    <a class="btn o" href="#projects">Explore My Work <i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+    <a class="btn g" href="#contact">Contact Me</a>
+   </div>
+  </div>
+  <div class="vis e" style="animation-delay:.5s" aria-hidden="true">
+   <!-- Abstract visual: scattered information resolving into one clear lens. Replace with a portrait if you like. -->
+   <svg viewBox="0 0 460 460" fill="none">
+    <circle cx="230" cy="230" r="200" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>
+    <circle cx="230" cy="230" r="150" stroke="rgba(255,255,255,.28)" stroke-width="1.5" stroke-dasharray="3 9"/>
+    <g fill="#fff">
+     <rect x="40" y="300" width="22" height="60" rx="11" opacity=".35"/><rect x="76" y="260" width="22" height="100" rx="11" opacity=".45"/>
+     <rect x="112" y="320" width="22" height="40" rx="11" opacity=".3"/><rect x="148" y="230" width="22" height="130" rx="11" opacity=".6"/>
+     <circle cx="70" cy="140" r="6" opacity=".5"/><circle cx="110" cy="100" r="4" opacity=".4"/><circle cx="150" cy="160" r="8" opacity=".6"/><circle cx="96" cy="196" r="5" opacity=".4"/>
+    </g>
+    <circle cx="290" cy="220" r="96" fill="rgba(16,16,16,.55)" stroke="#fff" stroke-width="3"/>
+    <circle cx="290" cy="220" r="52" fill="url(#lg)"/>
+    <path d="M360 290l50 50" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M262 232l20-24 16 14 22-30" stroke="#101010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFB27A"/><stop offset="1" stop-color="#FF5A1F"/></linearGradient></defs>
+   </svg>
+  </div>
+ </div>
+ <span class="scroll" aria-hidden="true"></span>
+</section>
+
+<section class="hl" aria-label="Professional highlights"><div class="wrap"><ul>
+ <li><small>01</small><b>Data &amp; Insights</b></li><li><small>02</small><b>Creative Thinking</b></li><li><small>03</small><b>Problem Solving</b></li><li><small>04</small><b>Digital Innovation</b></li>
+</ul></div></section>
+
+<section class="about" id="about" aria-labelledby="ab"><div class="wrap g">
+ <div class="rv"><span class="lab">Behind the Insight</span><h2 id="ab">Making Complex Things Simple.</h2></div>
+ <div class="r rv">
+  <p>I’m Mukut, the person behind Info Insight, a thoughtful, creative and results-oriented professional who enjoys finding the signal in the noise.</p>
+  <p>[Editable] My work starts with curiosity: ask better questions, look closely at the information, and present what matters in a way people can act on. My goal is to create work that is clear, useful and built to last. Add your role, experience and interests here.</p>
+  <a class="btn o" href="#contact">More About Me <i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+ </div>
+</div></section>
+
+<section class="sk" id="skills" aria-labelledby="sk"><div class="wrap">
+ <span class="lab">Skills &amp; Expertise</span><h2 id="sk">What I bring to the table.</h2>
+ <p class="mu" style="margin:16px 0 50px">Suggested areas, replace with your confirmed skills.</p>
+ <div class="grid3" id="skg"></div>
+</div></section>
+
+<section class="pr" id="projects" aria-labelledby="pj"><div class="wrap">
+ <div class="top"><div><span class="lab">Featured Projects</span><h2 id="pj">Work that makes<br>sense of things.</h2></div><p class="mu" style="max-width:320px">Placeholder projects. Swap in your real case studies and images.</p></div>
+ <div class="grid3" id="pg" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"></div>
+</div></section>
+
+<section class="ap" id="approach" aria-labelledby="apr"><div class="wrap">
+ <span class="lab">My Approach</span><h2 id="apr">How I Turn Ideas Into Impact.</h2>
+ <ol class="tl" style="list-style:none;margin:0;padding:0">
+  <li class="st rv"><span class="n">1</span><h3>Discover</h3><p>Understand the problem, explore information, and identify opportunities.</p></li>
+  <li class="st rv"><span class="n">2</span><h3>Analyze</h3><p>Find patterns, develop ideas, and transform information into useful insights.</p></li>
+  <li class="st rv"><span class="n">3</span><h3>Deliver</h3><p>Present clear solutions, meaningful outcomes, and impactful results.</p></li>
+ </ol>
+</div></section>
+
+<section class="ct" id="contact" aria-labelledby="cn"><div class="wrap"><div class="box">
+ <div>
+  <span class="lab">Contact</span>
+  <h2 id="cn">Have an Idea? Let’s Make It Happen.</h2>
+  <p class="mu" style="max-width:440px">I’m always interested in meaningful conversations, new ideas, and opportunities to create something valuable.</p>
+  <ul>
+   <li><a href="#contact" data-ph="email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 8 9 6 9-6"/></svg>your-email@example.com</a></li>
+   <li><a href="#contact" data-ph="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M8 7.5v.01M12 17v-6m0 3c0-2 4-3 4 0v3"/></svg>linkedin.com/in/your-profile</a></li>
+   <li><a href="#contact" data-ph="X / Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4 4 20"/></svg>x.com/your-handle</a></li>
+   <li><a href="#contact" data-ph="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1-4-2-6-2m12 4v-3a3 3 0 0 0-1-2c3 0 6-1 6-6a5 5 0 0 0-1-3 5 5 0 0 0 0-3s-1 0-3 1a10 10 0 0 0-6 0C6 4 5 4 5 4a5 5 0 0 0 0 3 5 5 0 0 0-1 3c0 5 3 6 6 6a3 3 0 0 0-1 2v3"/></svg>github.com/your-handle</a></li>
+  </ul>
+ </div>
+ <form id="f" novalidate>
+  <label>Name<input name="name" autocomplete="name" required></label>
+  <label>Email<input name="email" type="email" autocomplete="email" required></label>
+  <label>Message<textarea name="message" required></textarea></label>
+  <button class="btn o pl" type="submit" style="justify-self:start">Send Message</button>
+  <p class="msg" id="m" role="status" aria-live="polite"></p>
+ </form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="ft">
+  <div><a class="logo" href="#home">Mukut <span>/ Info Insight</span></a><p class="mu" style="margin-top:10px;max-width:280px">Clear thinking, meaningful insight.</p></div>
+  <nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <div class="so mu"><a href="#contact">LinkedIn</a><a href="#contact">X</a><a href="#contact">GitHub</a></div>
+ </div>
+ <p class="cp">© <span id="yr"></span> Mukut / Info Insight. All rights reserved.</p>
+</div></footer>
+
+<script>
+(function(){
+var ico={
+ chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5"/>',
+ puzzle:'<path d="M10 4a2 2 0 1 1 4 0v2h4v4h-2a2 2 0 1 0 0 4h2v4h-4v-2a2 2 0 1 0-4 0v2H6v-4h2a2 2 0 1 0 0-4H6V6h4z"/>',
+ chat:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>',
+ bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+ cpu:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>'};
+var sk=[["chart","Data Analysis & Insights","Turning raw numbers into patterns and decisions people can trust."],
+["book","Research & Information Management","Gathering, organising and verifying information so nothing gets lost."],
+["puzzle","Problem Solving","Breaking big, messy challenges into clear, workable steps."],
+["chat","Communication","Explaining ideas simply, in writing and in conversation."],
+["bulb","Creative Thinking","Finding fresh angles and connecting ideas that don’t obviously belong together."],
+["cpu","Digital Tools & Technology","Choosing and using the right tools to get the job done well."]];
+document.getElementById('skg').innerHTML=sk.map(function(s){return '<article class="card rv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+ico[s[0]]+'</svg></div><h3>'+s[1].replace('&','&amp;')+'</h3><p>'+s[2]+'</p></article>'}).join('');
+var art=[
+'<defs><linearGradient id="a1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF7A3D"/><stop offset="1" stop-color="#4a1208"/></linearGradient></defs><rect width="300" height="400" fill="url(#a1)"/><g fill="#fff"><rect x="40" y="250" width="34" height="90" rx="10" opacity=".5"/><rect x="92" y="200" width="34" height="140" rx="10" opacity=".7"/><rect x="144" y="150" width="34" height="190" rx="10"/><rect x="196" y="220" width="34" height="120" rx="10" opacity=".6"/></g><path d="M40 120c60-50 110 10 160-40l40 10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>',
+'<defs><linearGradient id="a2" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#262626"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient></defs><rect width="300" height="400" fill="url(#a2)"/><g stroke="#FF5A1F" fill="none" stroke-width="3"><circle cx="150" cy="190" r="90"/><circle cx="150" cy="190" r="60" opacity=".6"/><circle cx="150" cy="190" r="30" opacity=".4"/></g><g fill="#F5F5F5"><circle cx="150" cy="100" r="9"/><circle cx="228" cy="220" r="9"/><circle cx="96" cy="250" r="9"/></g><path d="M150 100 228 220 96 250z" stroke="#fff" stroke-width="1.5" fill="none" opacity=".6"/>',
+'<defs><linearGradient id="a3" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#c8321a"/><stop offset="1" stop-color="#FFB27A"/></linearGradient></defs><rect width="300" height="400" fill="url(#a3)"/><rect x="50" y="70" width="200" height="130" rx="18" fill="#101010" opacity=".88"/><rect x="70" y="92" width="90" height="10" rx="5" fill="#FF7A3D"/><rect x="70" y="116" width="150" height="8" rx="4" fill="#fff" opacity=".4"/><rect x="70" y="136" width="120" height="8" rx="4" fill="#fff" opacity=".25"/><rect x="50" y="225" width="95" height="100" rx="18" fill="#fff" opacity=".9"/><rect x="155" y="225" width="95" height="100" rx="18" fill="#101010" opacity=".75"/>'];
+var pj=[["Insight Dashboard","Data Visualisation","A placeholder for a dashboard that turns scattered metrics into one clear view."],
+["Research & Analysis","Research","A placeholder for a study that gathers, tests and summarises complex information."],
+["Digital Experience","Web & Product","A placeholder for a digital product shaped around what people actually need."]];
+document.getElementById('pg').innerHTML=pj.map(function(p,i){return '<a class="pc rv" href="#contact" aria-label="View project: '+p[0]+' (placeholder)"><div class="pimg"><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="'+p[0]+' placeholder visual">'+art[i]+'</svg></div><div class="cat">'+p[1]+'</div><h3>'+p[0].replace('&','&amp;')+'</h3><p>'+p[2]+'</p><span class="v">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>'}).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+/* header + menu */
+var h=document.getElementById('top'),bg=document.getElementById('bg'),lk=document.getElementById('lk');
+function sc(){h.classList.toggle('s',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
+bg.onclick=function(){var o=lk.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu')};
+lk.addEventListener('click',function(e){if(e.target.closest('a')){lk.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+/* active link + reveals */
+var ls=[].slice.call(document.querySelectorAll('.links a.l'));
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id=e.target.id;ls.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+['home','about','skills','projects','contact'].forEach(function(i){io.observe(document.getElementById(i))});
+var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}})},{threshold:.15});
+[].forEach.call(document.querySelectorAll('.rv'),function(el,i){el.style.transitionDelay=(i%3)*90+'ms';rv.observe(el)});
+/* contact form: needs a backend, see FORM_ENDPOINT */
+var FORM_ENDPOINT=''; // e.g. a Formspree / Web3Forms / your own API URL that accepts a POST
+var f=document.getElementById('f'),m=document.getElementById('m');
+function say(t,c){m.textContent=t;m.className='msg '+c}
+f.addEventListener('submit',function(ev){ev.preventDefault();
+ var d=new FormData(f),n=(d.get('name')||'').trim(),em=(d.get('email')||'').trim(),ms=(d.get('message')||'').trim();
+ if(!n||!ms){say('Please add your name and a message.','err');return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){say('Please enter a valid email address.','err');return}
+ if(!FORM_ENDPOINT){say('This form isn’t connected to an email service yet. Add your form endpoint in the page code to start receiving messages.','err');return}
+ say('Sending…','ok');
+ fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json'},body:d}).then(function(r){if(!r.ok)throw 0;f.reset();say('Message sent. Thank you, I’ll be in touch.','ok')}).catch(function(){say('Something went wrong. Please try again, or email directly.','err')});
+});
+})();
+</script>
+</body>
+</html>
